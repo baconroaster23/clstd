@@ -1,4 +1,4 @@
-﻿:root {
+:root {
   --bg: #121316;
   --bg-2: #17191d;
   --bg-3: #1d2026;
@@ -517,6 +517,15 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .download-card-actions { text-align: right; flex-shrink: 0; }
 .btn-large { padding: 16px 24px; }
 .small-note { margin: 12px 4px 0; color: #98a2ae; font-size: .85rem; }
+.support-link {
+  display: inline-block;
+  margin: 10px 4px 0;
+  color: #ff9a93;
+  font-size: .85rem;
+  text-decoration: none;
+  transition: color .18s ease;
+}
+.support-link:hover { color: #ffc0bc; text-decoration: underline; }
 
 /* Footer */
 .site-footer {
